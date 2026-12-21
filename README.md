@@ -1,4 +1,7 @@
-# Olá,Mundo
-Primeiro repositorio do **Curso de git** e *github*
+#Aprendendo markdown
 
-alteraçao remota
+lista numerada:
+
+1.teste
+3.dois
+4.verde
